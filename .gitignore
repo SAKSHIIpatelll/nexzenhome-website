@@ -1,0 +1,19 @@
+# Ignore virtual environment
+venv/
+
+# Ignore Python cache
+__pycache__/
+
+# Ignore database files
+instance/
+*.db
+
+# Ignore environment files
+.env
+
+# Ignore VS Code settings
+.vscode/
+
+flask_session/
+
+nexzenhome-website/
